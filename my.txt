@@ -1,0 +1,52 @@
+===============================================================================
+CHANGE OVER TIME ANALYSIS (TRENDS)
+===============================================================================
+Purpose:
+	-- Analyze a how measure evolves over time.
+	-- Helps track trends and identify seasonality in your data.
+	-- TOTAL[Measure] BY [Date Dimension]
+Samples:
+	-- Total Sales By Year
+	-- Average Cost By Month
+Note: 
+	-- In order to do this kind of analysis we usually target fac table
+===============================================================================
+SAMPLE 1:
+---- Add customer number and quantity column:
+img:1
+
+SAMPLE 2:
+---- Analyze sales performance over time (by month and by year):
+img:2
+
+
+
+
+===============================================================================
+Cumulative Analysis
+===============================================================================
+Purpose:
+    - Aggregate data progressively over time.
+	- Helps to understand whther our business is growing or declinig.
+	
+	TOTAL[Cumulative Measure] BY [Date Dimension]
+	
+Samples:
+	- Running Total Sales By Year
+	- Moving Average of Sales By Month
+
+Functions:
+	- For this type analysis we use in SQL the Aggregate Window Functions in order to 
+	find out cumulative values.
+===============================================================================
+
+SAMPLE 1: 
+---- Calculate the total sales per month
+---- and the total of sales over time (cumulative aggregation)
+img:3
+
+-- NOT: What is difference between using normal aggregation and cumulative aggregation?
+-- We usually use normal aggregations in order to check the perfornace of each individual row. Like
+-- if I want to see how each year is performing 
+-- but if we want to see its progression and we want to understand how our business is growing we have to use
+-- cumulative aggregation. Because we can see easily here the progress of our business over the year.
